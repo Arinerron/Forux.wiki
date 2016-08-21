@@ -1,1 +1,1 @@
-sample text footrr
+sample text footer
